@@ -1,0 +1,23 @@
+/* Dark architectural presentation, with drafting lines carried into the spec pages. */
+main[data-interior="dovrel-form"]{background:#f0f0e8;color:#171d17}
+main[data-interior="dovrel-form"] .lede{background:#222b22;color:#f5f5eb;position:relative;isolation:isolate;padding-block:clamp(46px,7.3vw,106px);align-items:end;margin-bottom:clamp(20px,2.8vw,45px)}
+main[data-interior="dovrel-form"] .lede:before{content:"";position:absolute;z-index:-1;inset:0;box-shadow:0 0 0 100vmax #222b22;clip-path:inset(0 -100vmax)}
+main[data-interior="dovrel-form"] .lede p{color:#e6e8de}
+main[data-interior="dovrel-form"] .lede h1{font-size:clamp(3.2rem,8vw,8rem);letter-spacing:-.069em;margin:0}
+main[data-interior="dovrel-form"] .pv-guide-title{color:#f5f5eb;background:#222b22;box-shadow:inset 0 -2px #ddf568}
+main[data-interior="dovrel-form"] .pv-guide-title h1{font-size:clamp(3rem,7.2vw,7.2rem)}
+main[data-interior="dovrel-form"] .pv-guide-grid aside{border-top:3px solid #75843c}
+main[data-interior="dovrel-form"] .pv-guide-grid .pv-note{background:#e1e8c4}
+main[data-interior="dovrel-form"] .cover img{display:block;aspect-ratio:2.15;object-fit:cover;object-position:center 58%}
+main[data-interior="dovrel-form"] .product{border-color:#8f9788}
+main[data-interior="dovrel-form"] .product img{background:#dce0d3}
+main[data-interior="dovrel-form"] .sec-head{border-bottom:1px solid #9ca692;padding-bottom:13px}
+main[data-interior="dovrel-form"] .calculator{border-top:1px solid #a8b097;padding-top:20px}
+@media(max-width:650px){main[data-interior="dovrel-form"] .cover img{aspect-ratio:1.35}}
+@media(prefers-reduced-motion:no-preference){
+ [data-scene=heading].scene-entered{animation:dovrel-type .73s cubic-bezier(.15,.6,.24,1) both}
+ [data-scene=photo].scene-entered{animation:dovrel-frame .91s cubic-bezier(.15,.6,.24,1) both}
+}
+@keyframes dovrel-type{from{opacity:.72;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes dovrel-frame{from{opacity:.71;clip-path:inset(0 2.5% 0 0)}to{opacity:1;clip-path:inset(0)}}
+
